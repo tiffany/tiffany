@@ -1,8 +1,8 @@
-### Hi, I'm Tiffany.
+### Thanks for stopping by and checking out my project. 
 
 I think some of the people who stand to benefit most from AI are also the ones with the least time to figure out how to use it.
 
-I'm a former startup PM exploring what AI could do for ordinary people with extraordinarily complicated lives.
+I'm a former PM exploring what AI could do for ordinary people with extraordinarily complicated lives.
 
 What if AI could notice things we didn't know to look for, anticipate needs we haven't articulated, and help us follow through on responsibilities that never really end?
 
