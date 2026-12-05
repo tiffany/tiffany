@@ -1,18 +1,16 @@
-### Thanks for stopping by and checking out my project. 
+### Building the missing system of record for the family side of care.
 
-I think some of the people who stand to benefit most from AI are also the ones with the least time to figure out how to use it.
+Clinics have systems. Insurers have systems. The 63 million Americans caring for a family member have a notes app and a memory.
 
-I'm a former PM exploring what AI could do for ordinary people with extraordinarily complicated lives.
+I'm Tiffany Lin, and I'm building **[Everyday Maestro](https://everydaymaestro.com)**: AI that notices what we didn't know to look for, anticipates what's about to break, and follows through. I build from lived experience as a caregiver.
 
-What if AI could notice things we didn't know to look for, anticipate needs we haven't articulated, and help us follow through on responsibilities that never really end?
+### Proof so far
 
-That's what I'm building toward.
+- **[CareLoop: The Catch](https://github.com/tiffany/careloop-the-catch)**: reads a week of a caregiver's paperwork and finds the hidden dependency nobody is holding. Every cited quote is verified against its source; nothing is sent without approval. Handles two people's care at once and revises the plan as new evidence arrives. 10 of 10 eval checks passed on a recorded run, including false-alarm and conflicting-dose tests. Built in one morning at Anthropic's Women in AI hackathon. [Demo](https://youtu.be/SRCJR7jy9fU)
+- **Kinflow**: agent memory and coordination across fragmented care systems. Built with Gemini.
 
-### Selected experiments
+### How I build
 
-- **CareLoop** — Can AI uncover consequential connections across seemingly unrelated information? Built with Claude, with source verification and documented evaluations.
-- **Kinflow** — Can AI retain context and coordinate responsibilities across fragmented systems? Built with Gemini, exploring agent orchestration, memory and tool use.
+Evidence is checked, not trusted. Uncertainty is flagged, not hidden. Limitations are written down. Every model gets the same evals.
 
-These are early experiments toward a larger vision I call **Everyday Maestro**.
-
-I want to build AI that gives people more capacity to live their lives, rather than becoming another thing they have to manage.
+[everydaymaestro.com](https://everydaymaestro.com)
