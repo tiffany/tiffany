@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Tiffany.
 
-<!--
-**tiffany/tiffany** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I think some of the people who stand to benefit most from AI are also the ones with the least time to figure out how to use it.
 
-Here are some ideas to get you started:
+I'm a former startup PM exploring what AI could do for ordinary people with extraordinarily complicated lives.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What if AI could notice things we didn't know to look for, anticipate needs we haven't articulated, and help us follow through on responsibilities that never really end?
+
+That's what I'm building toward.
+
+### Selected experiments
+
+- **CareLoop** — Can AI uncover consequential connections across seemingly unrelated information? Built with Claude, with source verification and documented evaluations.
+- **Kinflow** — Can AI retain context and coordinate responsibilities across fragmented systems? Built with Gemini, exploring agent orchestration, memory and tool use.
+
+These are early experiments toward a larger vision I call **Everyday Maestro**.
+
+I want to build AI that gives people more capacity to live their lives, rather than becoming another thing they have to manage.
